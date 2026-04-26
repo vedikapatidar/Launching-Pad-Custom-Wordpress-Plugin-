@@ -1,0 +1,12 @@
+{
+  "name": "Countdown",
+  "desc": "Simple hero theme",
+  "default_bg": "screenshot.jpg",
+  "defaults": {
+    "font_color": "#000000",
+    "heading_font": "Playfair Display",
+    "heading_size": 60,
+    "content_font": "Montserrat",
+    "content_size": 30
+  }
+}

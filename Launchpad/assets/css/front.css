@@ -1,0 +1,21 @@
+/* Basic styles used by templates */
+.glp-landing {
+    min-height: 70vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:60px 20px;
+    color: #fff;
+}
+.glp-landing .glp-inner { max-width:960px; width:100%; }
+.glp-landing .glp-heading { margin:0 0 10px; font-weight:700; }
+.glp-landing .glp-sub { margin:0 0 20px; opacity:0.95; }
+.glp-landing .glp-cta { margin-top:18px; }
+
+html{
+    overflow: hidden;
+}
+body{
+    margin: 0px;
+}

@@ -1,0 +1,152 @@
+.glp-wrap .glp-themes { display:flex; gap:12px; flex-wrap:wrap; }
+.glp-theme { border:1px solid #e1e1e1; padding:8px; width:200px; cursor:pointer; text-align:center; border-radius:3px; }
+.glp-theme.active { border-color: #1e73be; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+.glp-theme .thumb img { max-width:100%; display:block; }
+.glp-tab { background:#fff; padding:16px; border:1px solid #e5e5e5; margin-top:12px; border-radius:3px; }
+/* Ensure preview wrapper isn't forcing a tall colored bar */
+
+.nav-tab{
+    background: #fff;
+}
+.nav-tab-active, .nav-tab-active:focus, .nav-tab-active:focus:active, .nav-tab-active:hover, .nav-tab:hover{
+    background: #2271b1;
+    color: #fff;
+}
+
+/*Notify Subscriber*/
+.notify-subscribers{
+    max-height:100px;
+    overflow-y:scroll;
+    overflow-x:hidden;
+    padding:8px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    background: transparent;
+}
+
+/* Header layout */
+.glp-admin-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 20px 4px 10px !important;
+}
+
+.glp-theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+p.submit{
+    padding-left: 10px;
+}
+
+#glp-reset-button {
+    margin-bottom: 20px;
+}
+
+/* Light mode (default) */
+.glp-wrap.glp-light {
+    background-color: #f0f0f1;
+    color: #1d2327;
+}
+
+/* Dark mode – page background */
+body.toplevel_page_glp-launchpad.glp-admin-dark {
+    background-color: #020617;
+}
+
+body.toplevel_page_glp-launchpad.glp-admin-dark #wpbody-content {
+    background-color: #020617;
+}
+
+/* Dark mode – plugin wrapper */
+.glp-wrap.glp-dark {
+    background-color: #020617;
+    color: #e5e7eb;
+}
+
+.wrap.glp-wrap.glp-dark {
+    padding: 10px 20px 65px 20px;
+    margin: 0px !important;
+}
+
+#wpcontent{
+    padding-left: 0px;
+}
+.wrap.glp-wrap.glp-light {
+    padding-left: 20px !important;
+    padding-bottom: 65px !important;
+}
+
+#wpbody-content {
+    padding-bottom: 0px;
+}
+
+/* Tabs */
+.glp-wrap.glp-dark .glp-tabs .nav-tab {
+    background: #020617;
+    color: #9ca3af;
+    border-color: #374151;
+}
+
+.glp-wrap.glp-dark .glp-tabs .nav-tab.nav-tab-active {
+    background: #1f2937;
+    color: #f9fafb;
+    border-bottom-color: #1f2937;
+}
+
+/* General form layout */
+.glp-wrap.glp-dark .form-table th,
+.glp-wrap.glp-dark .form-table td {
+    background-color: #020617;
+    border-color: #374151;
+    color: #e5e7eb;
+}
+
+/* Inputs / textareas / selects */
+.glp-wrap.glp-dark input[type="text"],
+.glp-wrap.glp-dark input[type="number"],
+.glp-wrap.glp-dark input[type="email"],
+.glp-wrap.glp-dark textarea,
+.glp-wrap.glp-dark select , .glp-wrap.glp-dark #wpbody , .glp-wrap.glp-dark #tab-settings , .glp-wrap.glp-dark #tab-content , .glp-wrap.glp-dark #tab-customize , .glp-wrap.glp-dark #tab-seo , .glp-wrap.glp-dark #tab-preview {
+    background-color: #020617;
+    color: #e5e7eb;
+    border-color: #4b5563;
+}
+
+/* Radio / checkbox labels */
+.glp-wrap.glp-dark label {
+    color: #e5e7eb;
+}
+
+/* Theme cards */
+.glp-wrap.glp-dark .glp-themes .glp-theme {
+    background-color: #020617;
+    border-color: #4b5563;
+}
+
+/* Buttons */
+.glp-wrap.glp-dark .button,
+.glp-wrap.glp-dark .button-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+    color: #f9fafb;
+}
+
+/* Reset button special */
+.glp-wrap.glp-dark #glp-reset-button {
+    background: transparent;
+    color: #f87171;
+    border-color: #f87171;
+}
+
+.glp-wrap.glp-dark .glp-admin-title-text , .glp-wrap.glp-dark h2{
+    color: #e5e7eb;
+}
+.glp-wrap.glp-dark #wpcontent{
+    background: #020617;
+}
